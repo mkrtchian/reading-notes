@@ -1213,10 +1213,10 @@
   dependencies:
     "@types/unist" "*"
 
-"@types/node@^24.19.3":
-  version "24.19.3"
-  resolved "https://registry.yarnpkg.com/@types/node/-/node-24.19.3.tgz#0c3b5a119ebc26d1a4e091c47c911f78698719f8"
-  integrity sha512-oGTg5CEII0QAZVprxcT2xjcfKtZWOVSCk8nM5r3GwR1urRibeo2pj4pbYox9A326cJe6AzaV9DiC1uxiRSno2A==
+"@types/node@^24.19.4":
+  version "24.19.4"
+  resolved "https://registry.yarnpkg.com/@types/node/-/node-24.19.4.tgz#0e3f4b1d395738577d4d0e08f9403b00eae8f3d4"
+  integrity sha512-s04odlR3ksJrLu7QLi+pddkWLD0RmSbcP9KuWn2/ozQKAp/YgwBC/6x9kJj8yAzZnGPfxePm7zm7nysVPCRagw==
   dependencies:
     undici-types ">=7.24.0 <7.24.7"
 
